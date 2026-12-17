@@ -45,11 +45,12 @@ author:
       url: 
     - name: vk
       url:
-home:
-  section1: <h1>Siavash Aghajani</h1> 
-            <h1> سیاوش آقاجانی</h1>
-  section2: <h2>Notes of an electrical engineer</h2>
-            <h2>یادداشت های یک مهندس برق</h2>
+      
+#home:
+ # section1: <h1>Siavash Aghajani</h1> 
+   #         <h1> سیاوش آقاجانی</h1>
+  #section2: <h2>Notes of an electrical engineer</h2>
+    #        <h2>یادداشت های یک مهندس برق</h2>
   
 blog:
   #####################################cc_license: http://creativecommons.org/licenses/by-sa/4.0/ # A link to CC License of your choice.
